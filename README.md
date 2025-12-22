@@ -32,7 +32,7 @@ This is a web based math game built with a C++ backend and an HTML/CSS/JS fronte
 
 The project allows for standard development builds via CMake/vcpkg, but also features a fully automated **CI/CD pipeline** that containerizes the application with Docker and deploys it to a live production server.
 
-## 🚀 Live Deployment
+## Live Deployment
 The project is currently hosted on an Oracle Cloud VPS using a Dockerized environment behind a secure Caddy reverse proxy.
 
 **[Play the Game Here](https://se3-mathgame.duckdns.org)**
@@ -68,7 +68,7 @@ The project is currently hosted on an Oracle Cloud VPS using a Dockerized enviro
 ├── CMakeLists.txt      # Main CMake build script
 └── vcpkg.json          # vcpkg manifest for dependencies (crow, sqlite3, catch2)
 ```
-## ⚙️ CI/CD & Architecture
+## CI/CD & Architecture
 
 This project utilizes a modern DevOps pipeline to ensure code quality and automated deployment.
 1. Source Control: Code pushed to GitHub triggers the pipeline.
@@ -82,7 +82,7 @@ This project utilizes a modern DevOps pipeline to ensure code quality and automa
    - Pulls the new image from Docker Hub.
    - Restarts the containers using a Caddy sidecar container to handle HTTPS and Reverse Proxying.
   
-## 🐳 Running via Docker (Recommended)
+## Running via Docker (Recommended)
 
 You can run the game locally without installing C++ compilers or vcpkg if you have Docker installed.
 
@@ -96,7 +96,7 @@ docker run -p 8080:18080 mathgame
 
 Open your browser to `http://localhost:8080`.
 
-## 🛠️ Manual Development Setup
+## Manual Development Setup
 
 If you wish to modify the C++ code or run the project without Docker, follow these steps.
 
